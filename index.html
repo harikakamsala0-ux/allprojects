@@ -1,89 +1,142 @@
+
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Table</title>
-        <link rel="icon" href="">
-        <style>
-            body{
-                background-color: bisque;
-                display: flex;
-                justify-content: center; 
-                align-items: center;    
-                height: 50vh;
-                
-            }
-            table{
-                background-color: black;
-                color: white;
-                align-items: center;
-        
-            }
-            caption{
-                color: black;
-            }
-        </style>
-    </head>
-    <body>
-    <table border="1" >
-    <thead>
-        <caption>JAVA FULLSTACK DEVELOPMENT - TAP ACADEMY</caption>
-    </thead>
-    <tbody>
-        <tr>
-            <th>Day</th>
-            <th>9-10 AM</th>
-            <th>10-11 AM</th>
-            <th>11-12 PM</th>
-            <TH >1-2 PM</TH>
-            <TH>2-4 PM</TH>
+<head>
+    <title>Harika Portfolio</title>
 
-        </tr>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
 
-        <tr>
-            <th>Monday</th>
-            <td>MySQL</td>
-            <td>Java</td>
-            <td>SoftSkills</td>
-            <td rowspan="5" >Lunch Break</td>
-            <td>Mock</td>
-        </tr>
-        <tr>
-            <th>Tuesday</th>
-            <td colspan="2">Project Class</td>
-            
-            <td>Programming</td>
-            
-            <td>CSS</td>
+        body{
+            background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+            background-size:cover;
+            background-attachment:fixed;
+            background-position:center;
+            color:white;
+        }
 
-        </tr>
-        <tr>
-            <th>Wednesday</th>
-            <td>HTML</td>
-            <td>Python</td>
-            <td>DSA</td>
-            <td rowspan="2">Front End Project</td>
+        .overlay{
+            background:rgba(0,0,0,0.7);
+            min-height:100vh;
+            padding:40px;
+        }
 
-        </tr>
-        <tr>
-            <th>Thursday</th>
-            <td>Java</td>
-            <td colspan="2">React JS</td>
+        .hero{
+            text-align:center;
+            margin-bottom:50px;
+        }
 
-        </tr>
-        <tr>
-            <th>Friday</th>
-            <td>Programming</td>
-            <td>Java</td>
-            <td>DSA</td>
-            <td>JavaScript</td>
+        .hero h1{
+            font-size:50px;
+            color:#00d4ff;
+        }
 
-        </tr>
-    </tbody>
-    <tfoot>
-        <tr>
-            <td align="center" colspan="6">Note: Friday 2-4 PM optional activity slot</td>
-        </tr>
-    </tfoot>
-</table>
+        .hero h2{
+            margin-top:10px;
+            color:#f8f8f8;
+        }
+
+        .hero p{
+            margin-top:15px;
+            font-size:18px;
+        }
+
+        .projects{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:25px;
+        }
+
+        .card{
+            width:280px;
+            background:white;
+            color:black;
+            border-radius:15px;
+            padding:20px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h3{
+            color:#0077ff;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            margin-bottom:15px;
+        }
+
+        .card a{
+            text-decoration:none;
+            background:#0077ff;
+            color:white;
+            padding:10px 20px;
+            border-radius:5px;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:50px;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="hero">
+        <h1>Harika Kamsala</h1>
+        <h2>Full Stack Developer</h2>
+        <p>Passionate about building beautiful and user-friendly web applications.</p>
+    </div>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Lists Project</h3>
+            <p>HTML Lists demonstration project.</p>
+            <a href="https://snazzy-cat-3f5975.netlify.app/" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <h3>Table Project</h3>
+            <p>Responsive table design using HTML.</p>
+            <a href="https://harikakamsala0-ux.github.io/table/" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Project</h3>
+            <p>Personal portfolio website showcasing skills.</p>
+            <a href="https://harikas-portfolio-plus.lovable.app" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <h3>Forms Project</h3>
+            <p>HTML forms and validations project.</p>
+            <a href=" https://harikakamsala0-ux.github.io/forms/">View</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Harika Kamsala | Full Stack Developer</p>
+    </footer>
+
+</div>
+
 </body>
 </html>
+```
